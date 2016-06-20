@@ -7,5 +7,7 @@ Sample Component Referential with Stub Data.
 
 ![octocat](https://github.com/LGouellec/ComponentReferential/blob/master/SampleComposantRef/images/SampleComponentReferential.png)
 
+![octocat](https://github.com/LGouellec/ComponentReferential/blob/master/SampleComposantRef/images/sample2.jpg)
+
 
 
